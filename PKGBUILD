@@ -1,6 +1,5 @@
 # Maintainer: Bernhard Landauer <bernhard@manjaro.org>
-
-# Arch credits:
+# Archlinux credits:
 # Based on the file created for Arch Linux by:
 # Massimiliano Torromeo <massimiliano.torromeo@gmail.com>
 # Bob Fanger <bfanger(at)gmail>
@@ -11,7 +10,7 @@ _extramodules=extramodules-5.15-rt-MANJARO
 pkgname=$_linuxprefix-r8168
 _pkgname=r8168
 pkgver=8.049.02
-pkgrel=8
+pkgrel=9
 pkgdesc="A kernel module for Realtek 8168 network cards"
 url="http://www.realtek.com.tw"
 license=("GPL")
@@ -19,6 +18,7 @@ arch=('x86_64')
 depends=('glibc' "$_linuxprefix")
 makedepends=("$_linuxprefix-headers")
 provides=("$_pkgname=$pkgver")
+replaces=('linux510-rt-r8168')
 groups=("$_linuxprefix-extramodules")
 source=("https://github.com/mtorromeo/r8168/archive/refs/tags/$pkgver.tar.gz")
 sha256sums=('2b12d932e976f8f74b8d9545744c04beb4676dd7bc1d032dde51347ed1d8be24')
