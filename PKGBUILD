@@ -9,8 +9,8 @@ _linuxprefix=linux515-rt
 _extramodules=extramodules-5.15-rt-MANJARO
 pkgname=$_linuxprefix-r8168
 _pkgname=r8168
-pkgver=8.049.02
-pkgrel=30
+pkgver=8.050.03
+pkgrel=1
 pkgdesc="A kernel module for Realtek 8168 network cards"
 url="http://www.realtek.com.tw"
 license=("GPL")
@@ -21,7 +21,7 @@ provides=("$_pkgname=$pkgver")
 replaces=('linux510-rt-r8168')
 groups=("$_linuxprefix-extramodules")
 source=("https://github.com/mtorromeo/r8168/archive/refs/tags/$pkgver.tar.gz")
-sha256sums=('2b12d932e976f8f74b8d9545744c04beb4676dd7bc1d032dde51347ed1d8be24')
+sha256sums=('76f9e7c26a8ade7b01dd34060f5b17d74387f15e9b6baa6dbba8c43634a31ce6')
 
 install=$_pkgname.install
 
